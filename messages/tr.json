@@ -1,0 +1,29 @@
+{
+    "Navigation": {
+        "movies": "Filmler",
+        "recommendations": "Listeler",
+        "about": "Hakkında"
+    },
+    "Home": {
+        "featured": "Öne Çıkan",
+        "latest": "Son İncelemeler",
+        "curated": "Özel Listeler",
+        "viewAll": "Tümünü Gör"
+    },
+    "FilmDetail": {
+        "director": "Yönetmen",
+        "year": "Yıl",
+        "pros": "Artılar",
+        "cons": "Eksiler",
+        "recommendations": "Bunları da Sevebilirsiniz"
+    },
+    "Search": {
+        "placeholder": "Film ara...",
+        "noResults": "Sonuç bulunamadı."
+    },
+    "Common": {
+        "score": "Puan",
+        "loading": "Yükleniyor...",
+        "error": "Bir hata oluştu."
+    }
+}

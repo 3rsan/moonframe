@@ -1,0 +1,29 @@
+{
+    "Navigation": {
+        "movies": "Films",
+        "recommendations": "Lists",
+        "about": "About"
+    },
+    "Home": {
+        "featured": "Featured",
+        "latest": "Latest Reviews",
+        "curated": "Curated Lists",
+        "viewAll": "View All"
+    },
+    "FilmDetail": {
+        "director": "Director",
+        "year": "Year",
+        "pros": "Pros",
+        "cons": "Cons",
+        "recommendations": "You Might Also Like"
+    },
+    "Search": {
+        "placeholder": "Search films...",
+        "noResults": "No results found."
+    },
+    "Common": {
+        "score": "Score",
+        "loading": "Loading...",
+        "error": "An error occurred."
+    }
+}
